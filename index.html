@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="topbar"><i class="fa-solid fa-book-open"></i> Study Planner</div>
+    <div class="heading">
+        <h1>Plan Your <span>Study</span>,<br>Ace Your Exams</h1>
+        <p>Stay organized, track progress, and build consistent habits.</p>
+    </div>
+    <div class="container">
+        <div class="stats">
+            <div class="stat"><div class="num" id="sT">0</div><div class="label">Total</div></div>
+            <div class="stat"><div class="num" id="sD">0</div><div class="label">Done</div></div>
+            <div class="stat"><div class="num" id="sL">0</div><div class="label">Remaining</div></div>
+        </div>
+        <div class="progress-row"><span id="pPct">0% complete</span><div class="progress-track"><div class="progress-fill" id="pFill" style="width:0%"></div></div></div>
+        <div class="form">
+            <div class="form-row">
+                <div class="field" style="flex:2"><label>Task</label><input id="iTask" placeholder="e.g. Chapter 5 review"></div>
+                <div class="field"><label>Priority</label><select id="iPri"><option value="low">Low</option><option value="medium" selected>Medium</option><option value="high">High</option></select></div>
+            </div>
+            <div class="form-row">
+                <div class="field"><label>Subject</label><input id="iSub" placeholder="e.g. Mathematics"></div>
+                <div class="field"><label>Due Date</label><input type="date" id="iDate"></div>
+                <button class="btn" onclick="add()"><i class="fa-solid fa-plus"></i> Add</button>
+            </div>
+        </div>
+        <div class="tabs">
+            <button class="tab active" data-f="all">All</button>
+            <button class="tab" data-f="active">Active</button>
+            <button class="tab" data-f="done">Completed</button>
+        </div>
+        <div class="task-list" id="list"></div>
+        <div class="sec-head">Recommended Reading</div>
+        <div class="books" id="books"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
